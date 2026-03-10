@@ -28,7 +28,7 @@
 //     }
 // }
 import twilio from "twilio"
-import { analyzeMessage } from "../services/aiService.js"
+import { analyzeMessage } from "../aiservicesjs/aiService.js"
 
 export const receiveMessage = async (req, res) => {
 
