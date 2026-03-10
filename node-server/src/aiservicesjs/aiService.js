@@ -26,7 +26,7 @@ export const analyzeMessage = async (message) => {
 
 
     const response=await axios.post(
-        "https://ai-service.up.railway.app/analyze",{text:message}
+        "http://localhost:8000/analyze",{text:message}
     )
 
     const result=response.data
