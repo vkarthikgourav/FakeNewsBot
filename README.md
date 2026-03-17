@@ -116,18 +116,6 @@ fake-news-bot
 │
 └── README.md
 ```
-
----
-
-# Installation
-
-Clone the repository:
-
-```
-git clone https://github.com/yourusername/fake-news-bot.git
-cd fake-news-bot
-```
-
 ---
 
 # Setup Node Server
